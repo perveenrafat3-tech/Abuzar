@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Afrin</title>
+  <style>
+    :root{--bg1:#ffb6c1;--bg2:#ffd6e7;--card:#ffffffdd;--text:#4a2140;--accent:#ff4d8d;--accent2:#7c3aed}
+    *{box-sizing:border-box}html,body{margin:0;height:100%;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow:hidden;color:var(--text)}
+    body{background:linear-gradient(135deg,var(--bg1),var(--bg2));display:flex;align-items:center;justify-content:center}
+    .hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+    .heart{position:absolute;bottom:-40px;color:#fff;opacity:.55;animation:float linear infinite}
+    @keyframes float{from{transform:translateY(0) rotate(0deg)}to{transform:translateY(-110vh) rotate(360deg)}}
+    .wrap{width:min(92vw,780px);padding:18px}
+    .card{background:var(--card);backdrop-filter:blur(8px);border:1px solid #fff7;box-shadow:0 18px 60px #0000001f;border-radius:28px;padding:28px;position:relative;min-height:72vh;display:flex;align-items:center;justify-content:center;text-align:center}
+    .stage{display:none;width:100%;animation:fade .45s ease}
+    .stage.active{display:block}
+    @keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+    h1,h2{margin:.2em 0 .5em;line-height:1.15}.big{font-size:clamp(2rem,5vw,3.8rem)}.med{font-size:clamp(1.5rem,3.8vw,2.7rem)}
+    p{font-size:clamp(1rem,2.2vw,1.2rem);line-height:1.7;margin:.5em 0}
+    .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:20px;position:relative;min-height:70px}
+    button{border:none;border-radius:999px;padding:14px 24px;font-size:1rem;font-weight:700;cursor:pointer;transition:.25s transform,.25s background,.25s box-shadow;box-shadow:0 10px 24px #00000018}
+    button:active{transform:scale(.97)}
+    .next,.yes{background:linear-gradient(135deg,var(--accent),#ff7aa8);color:#fff}.next:hover,.yes:hover{transform:translateY(-2px)}
+    .no{background:#fff;color:var(--text);position:relative}
+    .note{font-size:.95rem;opacity:.8;margin-top:14px}
+    .letter{max-width:700px;margin:0 auto;text-align:left;white-space:pre-wrap}
+    .type{border-right:3px solid var(--accent);display:inline-block;animation:blink 1s steps(1) infinite}
+    @keyframes blink{50%{border-color:transparent}}
+    .anim-box{width:170px;height:170px;margin:0 auto 18px;border-radius:40px;background:radial-gradient(circle at 30% 30%, #fff, #ffc6dc 55%, #ff9bc0);display:grid;place-items:center;position:relative;overflow:hidden}
+    .pulse{width:70px;height:70px;background:var(--accent);transform:rotate(45deg);position:relative;animation:beat 1s infinite}
+    .pulse:before,.pulse:after{content:"";position:absolute;width:70px;height:70px;border-radius:50%;background:var(--accent)}
+    .pulse:before{left:-35px}.pulse:after{top:-35px}
+    @keyframes beat{0%,100%{transform:rotate(45deg) scale(1)}50%{transform:rotate(45deg) scale(1.12)}}
+    .spark{position:absolute;border-radius:50%;background:#fff;opacity:.7;animation:rise 2s linear infinite}
+    @keyframes rise{from{transform:translateY(35px) scale(.3);opacity:0}30%{opacity:.8}to{transform:translateY(-90px) scale(1.1);opacity:0}}
+    .final{font-size:clamp(1.25rem,3vw,1.7rem);line-height:1.8;max-width:680px;margin:0 auto;white-space:pre-wrap}
+    .small{font-size:.92rem;opacity:.8;margin-top:12px}
+  </style>
+</head>
+<body>
+  <div class="hearts" id="hearts"></div>
+  <div class="wrap">
+    <div class="card">
+      <section class="stage active" id="s1">
+        <h1 class="big">Happy first month anniversary, Afrin 🥳🛐💗</h1>
+        <p>It is a day special not just to me or you, but to us 🙏🏻🫂🎀.</p>
+        <p>I still remember the moment when you said yes to me 😭😭. I was confused at first, then excited, overjoyed, and then it hit me — yeaahh mann, I’m the happiest person on this planet 💞🌷🫶🏻.</p>
+        <p>So this was the beginning of a beautiful journey of our life which I never want to end 🛐🤧♾️.</p>
+        <p>Let’s give it our all together and stay by each other’s side in both our highs and lows 😊😚👀.</p>
+        <p>I luvvhhh uhhh soooo sooo muchhhh jaan 🫂🎀💗</p>
+        <div class="btns"><button class="next" onclick="go(2)">Next</button></div>
+      </section>
+      <section class="stage" id="s2">
+        <h2 class="med">My Dearest Afrin 🌷❤️</h2>
+        <div class="letter">
+          <p>Happy One Month Anniversary, jaan. 🫂💗</p>
+          <p>It’s crazy how just one month can change someone’s life. Thank you for saying “yes” that day — it was the beginning of something I’ll always cherish.</p>
+          <p>Thank you for every conversation, every smile, every laugh, and every little moment we’ve shared. The smallest moments with you have become some of my favorite memories.</p>
+          <p>But more than that, thank you for becoming my comfort place. You never judged me for who I am, and that is something I’ll always be grateful for. You came into my life when I was truly at my lowest, and without even realizing it, you made everything feel a little lighter. ❤️</p>
+          <p>That’s why I can’t imagine my life without you anymore. You’re not just my favorite person — you’re my peace, my comfort, and my home. 🌸🏡</p>
+          <p>I know one month isn’t a long time, but I hope this is only the beginning of a beautiful journey. I can’t promise that everything will always be perfect, but I do promise to always try my best — for you, for us, and for what we’re building together.</p>
+          <p>Happy First Month Anniversary once again, jaan. 🫂🎀<br>If I had to choose again… I’d still choose you. Every single time. ❤️</p>
+          <p>Forever yours,<br>— Abuzar ❤️</p>
+        </div>
+        <div class="btns"><button class="next" onclick="startAnim()">Next</button></div>
+      </section>
+      <section class="stage" id="s3">
+        <div class="anim-box"><div class="pulse"></div></div>
+        <h2 class="med" id="q" style="opacity:0">Will you stay with me forever?</h2>
+        <p id="q2" style="opacity:0">You can say yes or no... but I already know where this is going 😉</p>
+        <div class="btns" id="choice" style="opacity:0">
+          <button class="yes" onclick="go(4)">Yes</button>
+          <button class="no" id="noBtn">No</button>
+        </div>
+        <div class="small">Try the button. It likes to run away.</div>
+      </section>
+      <section class="stage" id="s4">
+        <h2 class="med">First of all, thanks for saying yewss😭🤭</h2>
+        <p class="final">Now at last I want to tell you that I know no one is perfect but still you chose me💟🙏🏻. So now it’s my turn to give it my all😭🛐. I will do everything to make our relationship work and though it’s very early, I want a life with you💗🫶🏻🫂. I love you Afrin so much💌🌸🌷</p>
+        <p class="small">Happy one month, my love.</p>
+      </section>
+    </div>
+  </div>
+<script>
+const stages=[...document.querySelectorAll('.stage')];
+const hearts=document.getElementById('hearts');
+for(let i=0;i<24;i++){const e=document.createElement('div');e.className='heart';e.textContent=['💗','🌷','🫶🏻','🎀','❤️'][i%5];e.style.left=Math.random()*100+'vw';e.style.fontSize=(14+Math.random()*22)+'px';e.style.animationDuration=(8+Math.random()*8)+'s';e.style.animationDelay=(-Math.random()*12)+'s';hearts.appendChild(e)}
+function go(n){stages.forEach((s,i)=>s.classList.toggle('active',i===n-1)); if(n===3) setTimeout(showQ,350)}
+function startAnim(){go(3)}
+function showQ(){['q','q2','choice'].forEach((id,i)=>setTimeout(()=>document.getElementById(id).style.opacity=1, i*350))}
+const noBtn=document.getElementById('noBtn');
+function moveNo(){const box=document.getElementById('choice');const r=box.getBoundingClientRect();const b=noBtn.getBoundingClientRect();const x=Math.random()*(r.width-b.width-10);const y=Math.random()*(Math.max(80,r.height)-b.height-10);noBtn.style.position='absolute';noBtn.style.left=x+'px';noBtn.style.top=y+'px'}
+noBtn.addEventListener('mouseover',moveNo);noBtn.addEventListener('touchstart',(e)=>{e.preventDefault();moveNo()},{passive:false});noBtn.addEventListener('click',e=>{e.preventDefault();moveNo()});
+</script>
+</body>
+</html>
